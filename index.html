@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Noodlisious serves fresh Asian street food, noodles, dumplings, rice dishes, and desserts in Ladysmith.">
+    <title>Noodlisious | Asian Street Food</title>
+    <link rel="preload" href="images/BACKGROUND.png" as="image">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" data-header>
+        <a class="brand" href="index.html" aria-label="Noodlisious home">
+            <span class="brand-mark">N</span>
+            <span>
+                <strong>NOODLISIOUS</strong>
+                <small>Ladysmith street food</small>
+            </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="site-nav" aria-label="Primary navigation" data-nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#info">Info</a>
+            <a href="menu.html">Full Menu</a>
+            <a class="nav-order" href="order.html">Order</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-background" aria-hidden="true"></div>
+            <div class="hero-content reveal">
+                <p class="eyebrow">Fresh. Saucy. Made to collect.</p>
+                <h1>Asian street food with bold flavour and serious comfort.</h1>
+                <p class="hero-copy">Noodles, dumplings, rice bowls, and sweet mango rice prepared fresh for lunch and dinner orders in Ladysmith.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="order.html">Build an Order</a>
+                    <a class="btn btn-ghost" href="#menu">See Favorites</a>
+                </div>
+                <dl class="hero-stats" aria-label="Ordering highlights">
+                    <div>
+                        <dt>1 hr</dt>
+                        <dd>Pre-order time</dd>
+                    </div>
+                    <div>
+                        <dt>R50+</dt>
+                        <dd>Fresh meals</dd>
+                    </div>
+                    <div>
+                        <dt>10pm</dt>
+                        <dd>Late weekend collection</dd>
+                    </div>
+                </dl>
+            </div>
+
+            <aside class="hero-feature reveal" aria-label="Featured dish">
+                <img src="images/Thai mango sweet rice.jpeg" alt="Thai Mango Sweet Rice">
+                <div>
+                    <span>New Arrival</span>
+                    <h2>Thai Mango Sweet Rice</h2>
+                    <p>Fresh mango, sticky rice, and coconut cream.</p>
+                    <strong>R80</strong>
+                </div>
+            </aside>
+        </section>
+
+        <section class="service-strip" aria-label="Noodlisious service details">
+            <div>
+                <span>Lunch</span>
+                <strong>Order by 11am</strong>
+            </div>
+            <div>
+                <span>Evening</span>
+                <strong>Order by 6pm</strong>
+            </div>
+            <div>
+                <span>Collection</span>
+                <strong>Ladysmith</strong>
+            </div>
+        </section>
+
+        <section class="section menu-preview" id="menu">
+            <div class="section-heading reveal">
+                <p class="eyebrow">Customer favorites</p>
+                <h2>Pick your craving</h2>
+                <a href="menu.html">View every dish</a>
+            </div>
+
+            <div class="dish-grid">
+                <article class="dish-card reveal">
+                    <img src="images/NOODLES.jpeg" alt="A bowl of Noodlisious noodles">
+                    <div class="dish-body">
+                        <span class="pill">Noodles</span>
+                        <h3>Signature Noodles</h3>
+                        <p>Vegetable, chicken, or prawn noodles tossed in a punchy house sauce.</p>
+                        <div class="dish-meta">
+                            <strong>From R50</strong>
+                            <button type="button" data-order="Signature Noodles">Order</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="dish-card reveal">
+                    <img src="images/dumplings.jpg" alt="Fresh dumplings with dipping sauce">
+                    <div class="dish-body">
+                        <span class="pill pill-jade">Dumplings</span>
+                        <h3>Steamed Dumplings</h3>
+                        <p>Vegetable, chicken, or prawn dumplings served with soy and chilli oil.</p>
+                        <div class="dish-meta">
+                            <strong>R75</strong>
+                            <button type="button" data-order="Dumplings">Order</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="dish-card reveal">
+                    <img src="images/egg rice noodles.jpeg" alt="Rice and noodle dish with egg">
+                    <div class="dish-body">
+                        <span class="pill pill-red">Rice Dishes</span>
+                        <h3>Loaded Rice Bowls</h3>
+                        <p>Bokkeumbap, spicy teriyaki rice, prawns and sesame rice, or rainbow fried rice.</p>
+                        <div class="dish-meta">
+                            <strong>R80</strong>
+                            <button type="button" data-order="Rice Dish">Order</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="featured-band">
+            <div class="featured-copy reveal">
+                <p class="eyebrow">Sweet finish</p>
+                <h2>Thai Mango Sweet Rice</h2>
+                <p>Fresh mango, sticky rice, coconut cream, and a light dessert finish after the spicy stuff.</p>
+                <a class="btn btn-primary" href="https://wa.me/27693552206?text=Hello%20I%20want%20Thai%20Mango%20Sweet%20Rice%20R80" target="_blank" rel="noopener">Order Dessert</a>
+            </div>
+            <div class="featured-image reveal">
+                <img src="images/Thai mango sweet rice.jpeg" alt="Thai mango sweet rice dessert">
+            </div>
+        </section>
+
+        <section class="section info-section" id="info">
+            <div class="section-heading reveal">
+                <p class="eyebrow">Before you order</p>
+                <h2>Collection times</h2>
+            </div>
+
+            <div class="info-grid">
+                <article class="info-card reveal">
+                    <span>01</span>
+                    <h3>Order ahead</h3>
+                    <p>Please place orders at least 1 hour before collection so everything is fresh.</p>
+                </article>
+                <article class="info-card reveal">
+                    <span>02</span>
+                    <h3>Lunch orders</h3>
+                    <p>Order by 11am and collect by 12:30pm.</p>
+                </article>
+                <article class="info-card reveal">
+                    <span>03</span>
+                    <h3>Evening orders</h3>
+                    <p>Order by 6pm and collect by 7:30pm. Friday and Saturday collections run until 10pm.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="gallery-row" aria-label="Noodlisious food gallery">
+            <img src="images/Noodles.webp" alt="Fresh noodle bowl">
+            <img src="images/Prawn egg.jpeg" alt="Prawn and egg dish">
+            <img src="images/stock-alert.jpeg" alt="Noodlisious stock alert">
+        </section>
+
+        <section class="order-panel" id="order">
+            <div class="order-copy reveal">
+                <p class="eyebrow">Ready when you are</p>
+                <h2>Send your order on WhatsApp.</h2>
+                <p>Choose from the menu, add notes, and collect from Ladysmith.</p>
+            </div>
+            <div class="order-actions reveal">
+                <a class="btn btn-primary" href="order.html">Build an Order</a>
+                <a class="btn btn-ghost" href="https://wa.me/27693552206?text=Hello%20I%20would%20like%20to%20place%20an%20order%20from%20Noodlisious" target="_blank" rel="noopener">Quick WhatsApp</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <strong>NOODLISIOUS</strong>
+        <p>069 355 2206 | Ladysmith</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse the Noodlisious menu of noodles, dumplings, rice dishes, and desserts.">
+    <title>Noodlisious Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" data-header>
+        <a class="brand" href="index.html" aria-label="Noodlisious home">
+            <span class="brand-mark">N</span>
+            <span>
+                <strong>NOODLISIOUS</strong>
+                <small>Ladysmith street food</small>
+            </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="site-nav" aria-label="Primary navigation" data-nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="index.html#info">Info</a>
+            <a class="nav-order" href="order.html">Order</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="reveal">
+                <p class="eyebrow">Noodlisious menu</p>
+                <h1>Everything saucy, steamy, sweet, and ready to collect.</h1>
+                <p>Filter the menu, choose your dish, then send the order straight to WhatsApp.</p>
+            </div>
+        </section>
+
+        <section class="filters" aria-label="Menu filters">
+            <button class="is-active" type="button" data-filter="all">All</button>
+            <button type="button" data-filter="noodles">Noodles</button>
+            <button type="button" data-filter="dumplings">Dumplings</button>
+            <button type="button" data-filter="rice">Rice</button>
+            <button type="button" data-filter="dessert">Dessert</button>
+        </section>
+
+        <section class="menu-grid" aria-label="Menu items">
+            <article class="menu-item reveal" data-category="noodles">
+                <img src="images/NOODLES.jpeg" alt="Vegetable noodles">
+                <div class="content">
+                    <span class="pill">Noodles</span>
+                    <h3>Vegetable Noodles</h3>
+                    <p>Fresh vegetables with signature Noodlisious sauce.</p>
+                    <span>R50</span>
+                    <button type="button" data-order="Vegetable Noodles - R50">Order</button>
+                </div>
+            </article>
+
+            <article class="menu-item reveal" data-category="noodles">
+                <img src="images/Noodles.webp" alt="Chicken noodles">
+                <div class="content">
+                    <span class="pill">Noodles</span>
+                    <h3>Chicken Noodles</h3>
+                    <p>Juicy chicken, noodles, vegetables, and bold sauce.</p>
+                    <span>R75</span>
+                    <button type="button" data-order="Chicken Noodles - R75">Order</button>
+                </div>
+            </article>
+
+            <article class="menu-item reveal" data-category="noodles">
+                <img src="images/Prawn noodle.webp" alt="Prawn noodles">
+                <div class="content">
+                    <span class="pill">Noodles</span>
+                    <h3>Prawn Noodles</h3>
+                    <p>Prawns, noodles, vegetables, soy sauce and house sauce.</p>
+                    <span>R80</span>
+                    <button type="button" data-order="Prawn Noodles - R80">Order</button>
+                </div>
+            </article>
+
+            <article class="menu-item reveal" data-category="dumplings">
+                <img src="images/dumplings.jpg" alt="Chicken dumplings">
+                <div class="content">
+                    <span class="pill pill-jade">Dumplings</span>
+                    <h3>Chicken Dumplings</h3>
+                    <p>Soft dumplings served with soy and chilli oil.</p>
+                    <span>R75</span>
+                    <button type="button" data-order="Chicken Dumplings - R75">Order</button>
+                </div>
+            </article>
+
+            <article class="menu-item reveal" data-category="dumplings">
+                <img src="images/vegatable dumpling.webp" alt="Vegetable dumplings">
+                <div class="content">
+                    <span class="pill pill-jade">Dumplings</span>
+                    <h3>Vegetable Dumplings</h3>
+                    <p>Vegetable filling with a warm, savoury finish.</p>
+                    <span>R75</span>
+                    <button type="button" data-order="Vegetable Dumplings - R75">Order</button>
+                </div>
+            </article>
+
+            <article class="menu-item reveal" data-category="dumplings">
+                <img src="images/Prawn dumpling.webp" alt="Prawn dumplings">
+                <div class="content">
+                    <span class="pill pill-jade">Dumplings</span>
+                    <h3>Prawn Dumplings</h3>
+                    <p>Juicy prawn dumplings with dipping sauce.</p>
+                    <span>R75</span>
+                    <button type="button" data-order="Prawn Dumplings - R75">Order</button>
+                </div>
+            </article>
+
+            <article class="menu-item reveal" data-category="rice">
+                <img src="images/RICE.webp" alt="Bokkeumbap rice dish">
+                <div class="content">
+                    <span class="pill pill-red">Rice</span>
+                    <h3>Bokkeumbap</h3>
+                    <p>Fried rice packed with savoury flavour.</p>
+                    <span>R80</span>
+                    <button type="button" data-order="Bokkeumbap - R80">Order</button>
+                </div>
+            </article>
+
+            <article class="menu-item reveal" data-category="rice">
+                <img src="images/egg rice noodles.jpeg" alt="Spicy teriyaki rice">
+                <div class="content">
+                    <span class="pill pill-red">Rice</span>
+                    <h3>Spicy Teriyaki Rice</h3>
+                    <p>Sweet, spicy, sticky, and satisfying.</p>
+                    <span>R80</span>
+                    <button type="button" data-order="Spicy Teriyaki Rice - R80">Order</button>
+                </div>
+            </article>
+
+            <article class="menu-item reveal" data-category="rice">
+                <img src="images/Prawn egg.jpeg" alt="Prawns and sesame rice">
+                <div class="content">
+                    <span class="pill pill-red">Rice</span>
+                    <h3>Prawns and Sesame Rice</h3>
+                    <p>Prawns, sesame, rice, and big street-food flavour.</p>
+                    <span>R80</span>
+                    <button type="button" data-order="Prawns and Sesame Rice - R80">Order</button>
+                </div>
+            </article>
+
+            <article class="menu-item reveal" data-category="dessert">
+                <img src="images/Thai mango sweet rice.jpeg" alt="Thai mango sweet rice">
+                <div class="content">
+                    <span class="pill pill-jade">Dessert</span>
+                    <h3>Thai Mango Sweet Rice</h3>
+                    <p>Fresh mango, sticky rice, and coconut cream.</p>
+                    <span>R80</span>
+                    <button type="button" data-order="Thai Mango Sweet Rice - R80">Order</button>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <button class="floating-btn" type="button" data-order="Noodlisious order">Quick Order</button>
+
+    <footer class="site-footer">
+        <strong>NOODLISIOUS</strong>
+        <p>069 355 2206 | Ladysmith</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="menu.js"></script>
+</body>
+</html>
